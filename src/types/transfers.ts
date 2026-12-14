@@ -29,7 +29,7 @@ export interface InitiateTransferParams {
   /**
    * Unique transaction reference.
    * Note: Squad requires appending your Merchant ID (e.g. 'MERCHANTID_12345').
-   * If `merchantId` was provided during Squad client setup, squad-js automatically
+   * If `merchantId` was provided during Squad client setup, squadpay automatically
    * prefixes it for you if it isn't already prefixed.
    */
   transaction_reference: string;

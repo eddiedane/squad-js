@@ -1,4 +1,4 @@
-# squad-js
+# squadpay
 
 Modern, universal, and typesafe TypeScript SDK for **[Squad Pay](https://docs.squadco.com/)** (HabariPay / GTCO).
 
@@ -22,13 +22,13 @@ Designed with Stripe-grade developer experience (DX), zero external runtime depe
 
 ```bash
 # pnpm
-pnpm add squad-js
+pnpm add squadpay
 
 # npm
-npm install squad-js
+npm install squadpay
 
 # bun
-bun add squad-js
+bun add squadpay
 ```
 
 ---
@@ -36,7 +36,7 @@ bun add squad-js
 ## Quickstart
 
 ```typescript
-import { Squad } from 'squad-js';
+import { Squad } from 'squadpay';
 
 // Auto-detects sandbox if key starts with 'sandbox_sk_'
 const squad = new Squad({
@@ -59,11 +59,11 @@ console.log(checkout.data.transaction_ref);
 
 ## Webhooks (Next.js App Router)
 
-Squad signs webhooks using **HMAC-SHA512** passed in the `x-squad-encrypted-body` header. `squad-js` verifies the signature using timing-safe comparisons and returns a strongly-typed discriminated union.
+Squad signs webhooks using **HMAC-SHA512** passed in the `x-squad-encrypted-body` header. `squadpay` verifies the signature using timing-safe comparisons and returns a strongly-typed discriminated union.
 
 ```typescript
 // app/api/webhook/squad/route.ts
-import { Squad } from 'squad-js';
+import { Squad } from 'squadpay';
 
 const squad = new Squad({
   secretKey: process.env.SQUAD_SECRET_KEY!,
@@ -266,7 +266,7 @@ import {
   SquadAPIError,
   SquadAuthenticationError,
   SquadSignatureVerificationError,
-} from 'squad-js';
+} from 'squadpay';
 
 try {
   await squad.transactions.verify('INVALID_REF');

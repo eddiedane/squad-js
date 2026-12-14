@@ -1,5 +1,5 @@
 {
-  "name": "squad-js",
+  "name": "squadpay",
   "version": "1.0.0",
   "description": "Modern, typesafe TypeScript SDK for Squad Pay (HabariPay / GTCO)",
   "type": "module",

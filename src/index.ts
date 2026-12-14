@@ -14,7 +14,7 @@ import type { SquadConfig } from './types/common.js';
  *
  * @example
  * ```ts
- * import { Squad } from 'squad-js';
+ * import { Squad } from 'squadpay';
  *
  * const squad = new Squad({
  *   secretKey: process.env.SQUAD_SECRET_KEY!,
